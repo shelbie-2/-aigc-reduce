@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+
+# 生成的中间文件与论文草稿
+*.docx.bak
+~$*.docx
+*.tmp
+
+# 检测报告 / 隐私材料（不要提交）
+*检测报告*.pdf
+*检测报告*.png
+paper.txt
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

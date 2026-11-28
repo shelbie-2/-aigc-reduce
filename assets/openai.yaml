@@ -1,0 +1,7 @@
+interface:
+  display_name: "AIGC Deep Reduce"
+  short_description: "One-step agent that detects and reduces AI-writing traces in academic papers"
+  default_prompt: "Use $aigc-deepl to reduce AIGC traces in this academic text: diagnose, decide a strategy, rewrite, self-check, and iterate."
+
+policy:
+  allow_implicit_invocation: true
